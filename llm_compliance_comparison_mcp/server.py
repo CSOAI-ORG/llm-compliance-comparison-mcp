@@ -25,11 +25,11 @@ from typing import Optional
 
 from mcp.server.fastmcp import FastMCP
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 # Tier authentication (connects to Stripe subscriptions)
 try:
-    from auth_middleware import get_tier_from_api_key, Tier, TIER_LIMITS
+    from .auth_middleware import get_tier_from_api_key, Tier, TIER_LIMITS
     AUTH_AVAILABLE = True
 except ImportError:
     AUTH_AVAILABLE = False  # Runs without auth in dev mode
