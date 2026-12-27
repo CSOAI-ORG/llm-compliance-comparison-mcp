@@ -351,7 +351,7 @@ def compare_providers(
     comparison_criteria: Optional[list[str]] = None,
     framework: str = "all",
     caller: str = "anonymous",
-    tier: str = "free", api_key: str = "") -> str:
+    tier: str = "free", api_key: str = "") -> dict:
     """Compare LLM providers (Claude, GPT-4, Gemini, Llama, Mistral) against
     governance standards. Score providers on transparency, safety, data governance,
     and accountability.
@@ -455,7 +455,7 @@ def recommend_for_use_case(
     self_hosting_required: bool = False,
     budget_constraint: str = "flexible",
     caller: str = "anonymous",
-    tier: str = "free", api_key: str = "") -> str:
+    tier: str = "free", api_key: str = "") -> dict:
     """Given a use case and jurisdiction, recommend the most compliant LLM provider.
     Considers regulatory requirements, data residency, safety needs, and
     deployment constraints.
@@ -620,7 +620,7 @@ def provider_risk_profile(
     provider: str,
     deployment_context: str = "enterprise",
     caller: str = "anonymous",
-    tier: str = "free", api_key: str = "") -> str:
+    tier: str = "free", api_key: str = "") -> dict:
     """Generate a detailed risk profile for a specific LLM provider.
     Covers vendor risk, data handling, regulatory compliance, operational
     risks, and AI-specific risks.
@@ -757,7 +757,7 @@ def compliance_matrix(
     frameworks: Optional[list[str]] = None,
     providers: Optional[list[str]] = None,
     caller: str = "anonymous",
-    tier: str = "free", api_key: str = "") -> str:
+    tier: str = "free", api_key: str = "") -> dict:
     """Generate a compliance matrix showing all providers against all frameworks.
     Shows coverage status per provider per framework with rationale.
 
@@ -887,7 +887,7 @@ def crosswalk_providers(
     providers: Optional[list[str]] = None,
     csoai_articles: Optional[list[str]] = None,
     caller: str = "anonymous",
-    tier: str = "free", api_key: str = "") -> str:
+    tier: str = "free", api_key: str = "") -> dict:
     """Map LLM provider safety policies to CSOAI Partnership Charter articles.
     Shows how each provider's governance aligns with CSOAI's 52-article framework.
 
